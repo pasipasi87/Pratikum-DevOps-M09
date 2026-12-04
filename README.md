@@ -17,3 +17,4 @@ Artefak praktikum mata kuliah DevOps, Politeknik Negeri Batam.
 | lib/common.sh | Fungsi logging dan validasi bersama |
 | sysreport.sh | Laporan kesehatan sistem (exit 0 sehat, 2 melewati ambang) |
 Pipeline dikelola dengan GitHub Actions.
+Catatan: pipeline dilewati untuk perubahan dokumentasi.
