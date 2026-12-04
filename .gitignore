@@ -6,3 +6,4 @@ __pycache__/
 app.log
 ci-report.json
 *.bak
+laporan-test.xml
